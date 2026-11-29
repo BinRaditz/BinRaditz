@@ -6,9 +6,9 @@ Electrical Engineering (Automation System)
 
 I'm a graduate in Electrical Engineering with a specialization in Automation. Passionate about technology, I focus on developing solutions in IoT, Data, and AI, combining my engineering background with software development to build intelligent, connected systems.
 
-* 🌍  I'm based in Thailand
-* ✉️  You can contact me at [bin.rahchahun@gmail.com](mailto:bin.rahchahun@gmail.com)
-* ⚡  I’m the Flash… not for speed on foot, but for how fast I can write code.
+- 🌍  I'm based in Thailand
+- ✉️  You can contact me at [bin.rahchahun@gmail.com](mailto:bin.rahchahun@gmail.com)
+- ⚡  I’m the Flash… not for speed on foot, but for how fast I can write code.
 
 ![Image](https://github.com/user-attachments/assets/a37a255f-ae27-4faa-95d0-c9103f89a307)
 
@@ -26,6 +26,14 @@ I'm a graduate in Electrical Engineering with a specialization in Automation. Pa
 
 ### Badges
 
+<b>Certifications</b>
+
+<p align="left">
+  <a href="https://www.solidworks.com/support/community-certification" target="_blank" rel="noreferrer">
+    <img src="./SOLIDWORKS DESIGN - ASSOCIATE.png" width="110" height="110" alt="Dassault Systèmes SOLIDWORKS Design Associate Badge" title="SOLIDWORKS Design Associate" />
+  </a>
+</p>
+
 <b>My GitHub Stats</b>
 
 <a href="http://www.github.com/BinRaditz"><img src="https://github-readme-stats.vercel.app/api?username=BinRaditz&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="BinRaditz's GitHub stats" /></a>
@@ -35,3 +43,6 @@ I'm a graduate in Electrical Engineering with a specialization in Automation. Pa
 <a href="http://www.github.com/BinRaditz"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=BinRaditz&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="GitHub Commits Graph" /></a>
 
 <a href="https://github.com/BinRaditz" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BinRaditz&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+```[cite: 1]
+
+Would you like to add any other certification badges or shields.io status badges alongside your SOLIDWORKS badge?

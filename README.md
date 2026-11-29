@@ -26,7 +26,8 @@ I'm a graduate in Electrical Engineering with a specialization in Automation. Pa
 
 ### Badges
 
-<b>Certifications</b>
+<b>Certifications</b><img width="851" height="852" alt="SOLIDWORKS DESIGN - ASSOCIATE" src="https://github.com/user-attachments/assets/e81d5ce7-54af-4f41-9d14-073c84f0c572" />
+
 
 <p align="left">
   <a href="https://www.solidworks.com/support/community-certification" target="_blank" rel="noreferrer">
@@ -45,4 +46,3 @@ I'm a graduate in Electrical Engineering with a specialization in Automation. Pa
 <a href="https://github.com/BinRaditz" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BinRaditz&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
 ```[cite: 1]
 
-Would you like to add any other certification badges or shields.io status badges alongside your SOLIDWORKS badge?
